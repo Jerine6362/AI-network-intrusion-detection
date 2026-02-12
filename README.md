@@ -1,6 +1,6 @@
-AI Real-Time Network Intrusion Detection System using Scapy
+# AI Real-Time Network Intrusion Detection System using Scapy
 
-Project Overview
+## Project Overview
 
 This project implements a real-time network intrusion detection system using Python, Scapy, and a machine learning model. It captures live network packets, extracts relevant features, analyzes them using an AI model, and visualizes intrusion alerts through an interactive dashboard.
 
@@ -8,48 +8,50 @@ The system demonstrates how cybersecurity monitoring, packet analysis, and artif
 
 ---
 
-Key Features
+## Key Features
 
-#Real-Time Packet Capture
+### Real-Time Packet Capture
 
-Uses Scapy to sniff live network traffic.
-Supports TCP, UDP, ICMP, and IP-based packets.
-Captures packets directly from the system network interface.
+* Uses Scapy to sniff live network traffic
+* Supports TCP, UDP, ICMP, and IP-based packets
+* Captures packets directly from the system network interface
 
-#AI-Based Intrusion Detection
+### AI-Based Intrusion Detection
 
 Extracts packet features such as:
 
-  Packet length
-  Protocol number
-  Source port
-  Destination port
+* Packet length
+* Protocol number
+* Source port
+* Destination port
+
 Uses a trained machine learning model to classify traffic as:
 
-  Normal
-  Intrusion
+* Normal
+* Intrusion
 
-#Live Dashboard Visualization
+### Live Dashboard Visualization
 
-Built using Streamlit.
-Displays:
+* Built using Streamlit
+* Displays:
 
-  Total packets analyzed
-  Intrusion count
-  Normal traffic count
-  Recent alerts table
-  Traffic distribution charts
+  * Total packets analyzed
+  * Intrusion count
+  * Normal traffic count
+  * Recent alerts table
+  * Traffic distribution charts
 
-#Automated Logging
+### Automated Logging
 
-All predictions stored in CSV logs.
-Logs include timestamp, source IP, destination IP, and prediction.
-Dashboard updates automatically from logs.
+* All predictions stored in CSV logs
+* Logs include timestamp, source IP, destination IP, and prediction
+* Dashboard updates automatically from logs
 
 ---
 
-Project Structure
+## Project Structure
 
+```
 Scapy_Project/
 │
 ├── models/
@@ -69,10 +71,11 @@ Scapy_Project/
 ├── run.py
 ├── requirements.txt
 └── README.md
+```
 
 ---
 
-Installation
+## Installation
 
 Install required packages:
 
@@ -82,16 +85,16 @@ pip install -r requirements.txt
 
 Windows users must also install:
 
-Npcap (required for packet sniffing):
+Npcap (required for packet sniffing)
 https://npcap.com/
 
 Install with WinPcap compatibility enabled.
 
 ---
 
-How to Run the Project
+## How to Run the Project
 
-#Step 1: Start Packet Sniffing (Administrator Required)
+### Step 1: Start Packet Sniffing (Administrator Required)
 
 Open Command Prompt as Administrator:
 
@@ -101,73 +104,73 @@ python run.py
 
 This will:
 
-Capture live packets using Scapy
-Extract features
-Run AI predictions
-Log results
+* Capture live packets using Scapy
+* Extract features
+* Run AI predictions
+* Log results
 
 ---
 
-Step 2: Launch Dashboard
+### Step 2: Launch Dashboard
 
 In another terminal:
 
-
+```
 python -m streamlit run dashboard.py
-
+```
 
 The dashboard will open in a browser and update automatically.
 
 ---
 
-Generating Network Traffic for Testing
+## Generating Network Traffic for Testing
 
 You can generate traffic by:
 
-Browsing websites
-Streaming content
-Running ping commands:
+* Browsing websites
+* Streaming content
+* Running ping commands:
 
-
+```
 ping google.com
-
+```
 
 This will produce live packets for analysis.
 
 ---
 
-Ethical Usage Notice
+## Ethical Usage Notice
 
 This project is intended for:
 
-Educational purposes
-Authorized cybersecurity research
-Controlled network environments
+* Educational purposes
+* Authorized cybersecurity research
+* Controlled network environments
 
 Do not capture traffic on networks without permission.
 
 ---
 
-Technologies Used
+## Technologies Used
 
-Python
-Scapy (packet sniffing)
-Scikit-learn (machine learning)
-Pandas and NumPy (data processing)
-Streamlit (dashboard visualization)
-
----
-
-Future Improvements
-
-Advanced intrusion detection models
-Real-time alert notifications
-Protocol-specific anomaly detection
-Dashboard enhancements and reporting
-Automated attack simulation testing
+* Python
+* Scapy (packet sniffing)
+* Scikit-learn (machine learning)
+* Pandas and NumPy (data processing)
+* Streamlit (dashboard visualization)
 
 ---
 
-Author Note
+## Future Improvements
+
+* Advanced intrusion detection models
+* Real-time alert notifications
+* Protocol-specific anomaly detection
+* Dashboard enhancements and reporting
+* Automated attack simulation testing
+
+---
+
+## Author Note
 
 This project demonstrates the integration of networking fundamentals, cybersecurity monitoring, machine learning, and visualization techniques in a practical real-time system.
